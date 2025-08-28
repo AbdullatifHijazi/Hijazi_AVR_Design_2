@@ -1,0 +1,18 @@
+/*
+ * RS_485_Test.h
+ *
+ *  Created on: Feb 20, 2023
+ *      Author: abdulatif.hegazy
+ */
+
+#ifndef _APPLICATION_03_COMMUNICATIONTESTS_02_PROCESS_RS485_TEST_RS_485_TEST_H_
+#define _APPLICATION_03_COMMUNICATIONTESTS_02_PROCESS_RS485_TEST_RS_485_TEST_H_
+
+
+const char MsgRs485Test[] = "Testing RS485...";
+
+void ProcessRs485Test(void);
+
+
+
+#endif /* 01_APPLICATION_03_COMMUNICATIONTESTS_02_PROCESS_RS485_TEST_RS_485_TEST_H_ */

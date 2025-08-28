@@ -1,0 +1,15 @@
+/*
+ * Command_Test.h
+ *
+ *  Created on: Mar 12, 2023
+ *      Author: abdulatif.hegazy
+ */
+
+#ifndef _APPLICATION_03_COMMUNICATIONTESTS_COMMAND_TEST_COMMAND_TEST_H_
+#define _APPLICATION_03_COMMUNICATIONTESTS_COMMAND_TEST_COMMAND_TEST_H_
+
+int RF_Test(char str1[], char str2[]);
+
+
+
+#endif /* 01_APPLICATION_03_COMMUNICATIONTESTS_COMMAND_TEST_COMMAND_TEST_H_ */

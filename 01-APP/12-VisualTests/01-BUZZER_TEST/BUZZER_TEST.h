@@ -1,0 +1,16 @@
+/*
+ * BUZZER_TEST.h
+ *
+ *  Created on: Feb 12, 2023
+ *      Author: abdulatif.hegazy
+ */
+
+#ifndef _APPLICATION_04_VISUALTESTS_BUZZER_TEST_BUZZER_TEST_H_
+#define _APPLICATION_04_VISUALTESTS_BUZZER_TEST_BUZZER_TEST_H_
+
+void BUZZER_TEST(void);
+
+
+
+
+#endif /* 01_APPLICATION_04_VISUALTESTS_BUZZER_TEST_BUZZER_TEST_H_ */
